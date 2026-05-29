@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact | Ruban Devadhas</title>
+  
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Font -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  
+
+
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/chatbot.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+  <div class="logo">
+    Ruban.
+  </div>
+
+  <ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="about.html">About</a></li>
+
+    <li><a href="skills.html">Skills</a></li>
+
+    <li><a href="projects.html">Projects</a></li>
+	
+	<li><a href="achievements.html">Recognition</a></li>
+
+    <li><a href="contact.html" class="active">Contact</a></li>
+
+  </ul>
+
+<i class="fa-solid fa-bars menu-toggle"></i></nav>
+
+<!-- CONTACT -->
+
+<section class="contact-section">
+
+  <div class="contact-container">
+
+    <!-- LEFT -->
+
+    <div class="contact-left">
+
+      <h4>GET IN TOUCH</h4>
+
+      <h1>Let's Work Together</h1>
+
+      <p>
+        Feel free to reach out for enterprise workload automation,
+        Stonebranch implementation, IBM Workload Scheduler support,
+        migration projects, Managed File Transfer (MFT) solutions,
+        or automation consulting opportunities.
+      </p>
+
+      <div class="contact-info">
+
+        <div class="info-card">
+
+          <i class="fa-solid fa-envelope"></i>
+
+          <div>
+
+            <h3>Email</h3>
+
+            <span>rubandevadhas@gmail.com</span>
+
+          </div>
+
+        </div>
+
+        <div class="info-card">
+
+          <i class="fa-solid fa-phone"></i>
+
+          <div>
+
+            <h3>Phone</h3>
+
+            <span>+91 75984 23012</span>
+
+          </div>
+
+        </div>
+
+        <div class="info-card">
+
+          <i class="fa-brands fa-linkedin-in"></i>
+
+          <div>
+
+            <h3>LinkedIn</h3>
+
+            <span>linkedin.com/in/ruban-devadhas-2294992b0</span>
+
+          </div>
+
+        </div>
+
+        <div class="info-card">
+
+          <i class="fa-solid fa-location-dot"></i>
+
+          <div>
+
+            <h3>Location</h3>
+
+            <span>Tamil Nadu, India</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="contact-card">
+
+      <h2>Send Message</h2>
+
+      <!-- FORM -->
+
+      <form action="mailto:rubandevadhas@gmail.com" method="post" enctype="text/plain">
+
+        <div class="form-group">
+
+          <input type="text" placeholder="Your Name" required>
+
+        </div>
+
+        <div class="form-group">
+
+          <input type="email" placeholder="Your Email" required>
+
+        </div>
+
+        <div class="form-group">
+
+          <input type="text" placeholder="Subject" required>
+
+        </div>
+
+        <div class="form-group">
+
+          <textarea placeholder="Write your message..." required></textarea>
+
+        </div>
+
+        <button type="submit" class="send-btn">
+
+          <i class="fa-solid fa-paper-plane"></i>
+
+          Send Message
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CHATBOT BUTTON -->
+
+<div class="chatbot-toggler">
+  <i class="fa-solid fa-comments"></i>
+</div>
+
+<!-- CHATBOX -->
+
+<div class="chatbot">
+
+  <div class="chat-header">
+
+    <h3>Ruban AI Assistant</h3>
+
+    <span class="close-btn">
+      ✖
+    </span>
+
+  </div>
+
+  <div class="chat-body">
+
+    <div class="bot-message">
+      👋 Hello! Ask me about skills, projects, or experience.
+    </div>
+
+  </div>
+
+  <div class="chat-footer">
+
+    <input
+      type="text"
+      id="user-input"
+      placeholder="Ask something..."
+    >
+
+    <button onclick="sendMessage()">
+      <i class="fa-solid fa-paper-plane"></i>
+    </button>
+
+  </div>
+
+</div>
+
+
+
+
+<div id="chatbot-container"></div>
+<script src="js/chatbot.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/common.js"></script>
+</body>
+
+</html>

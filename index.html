@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruban Devadhas | Portfolio</title>
+  
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  
+
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="css/chatbot.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <div class="logo">
+      Ruban.
+    </div>
+    <i class="fa-solid fa-bars menu-toggle"></i>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+	  <li><a href="achievements.html">Recognition</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="hero-container">
+
+      <!-- LEFT -->
+
+      <div class="hero-text">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Ruban Devadhas</h1>
+
+        <h2>
+          Workload Automation Expert <br>
+          & Services Consultant
+        </h2>
+
+        <p>
+          Dedicated and results-driven
+          <span class="highlight">Workload Automation Specialist</span>
+          with 5+ years of experience in enterprise job scheduling,
+          orchestration, automation, and
+          <span class="highlight">Managed File Transfer (MFT)</span>
+          solutions.
+        </p>
+
+        <!-- BUTTONS -->
+
+        <div class="hero-buttons">
+
+          <a href="mailto:rubandevadhas@gmail.com" class="btn primary-btn">
+            <i class="fa-solid fa-envelope"></i>
+            Contact Me
+          </a>
+
+          <a href="#" class="btn secondary-btn">
+            <i class="fa-solid fa-download"></i>
+            Download Resume
+          </a>
+
+        </div>
+
+        <!-- SOCIAL -->
+
+        <div class="social-icons">
+
+          <a href="https://www.linkedin.com/" target="_blank">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <a href="mailto:rubandevadhas@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+
+          <a href="#">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+
+      <div class="hero-image">
+
+        <div class="image-wrapper">
+
+          <!-- YOUR PHOTO -->
+
+          <img src="images/profile.png">
+
+        </div>
+		
+		<div class="floating-card card-one">
+          ⚡ 5+ Years Experience
+        </div>
+
+        <div class="floating-card card-two">
+          🚀 Enterprise Automation & MFT
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+<!-- CHATBOT BUTTON -->
+
+<div class="chatbot-toggler">
+  <i class="fa-solid fa-comments"></i>
+</div>
+
+<!-- CHATBOX -->
+
+<div class="chatbot">
+
+  <div class="chat-header">
+
+    <h3>Ruban AI Assistant</h3>
+
+    <span class="close-btn">
+      ✖
+    </span>
+
+  </div>
+
+  <div class="chat-body">
+
+    <div class="bot-message">
+      👋 Hello! Ask me about skills, projects, or experience.
+    </div>
+
+  </div>
+
+  <div class="chat-footer">
+
+    <input
+      type="text"
+      id="user-input"
+      placeholder="Ask something..."
+    >
+
+    <button onclick="sendMessage()">
+      <i class="fa-solid fa-paper-plane"></i>
+    </button>
+
+  </div>
+
+</div>
+
+
+
+
+<div id="chatbot-container"></div>
+<script src="js/chatbot.js"></script>
+<script src="js/index.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>

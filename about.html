@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Me | Ruban Devadhas</title>
+  
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  
+
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/chatbot.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+  <div class="logo">
+    Ruban.
+  </div>
+
+  <ul class="nav-links">
+
+    <li><a href="index.html">Home</a></li>
+
+    <li><a href="about.html" class="active">About</a></li>
+
+    <li><a href="skills.html">Skills</a></li>
+
+    <li><a href="projects.html">Projects</a></li>
+	
+	<li><a href="achievements.html">Recognition</a></li>
+
+    <li><a href="contact.html">Contact</a></li>
+
+  </ul>
+
+<i class="fa-solid fa-bars menu-toggle"></i></nav>
+
+<!-- ABOUT -->
+
+<section class="about-section">
+
+  <div class="about-container">
+
+    <!-- LEFT -->
+
+    <div class="profile-card">
+
+      <div class="profile-image">
+
+        <img src="images/profile.png">
+
+      </div>
+
+      <h2>Ruban Devadhas</h2>
+
+      <h4>Workload Automation Specialist</h4>
+
+      <div class="info-item">
+        <i class="fa-solid fa-location-dot"></i>
+        India
+      </div>
+
+      <div class="info-item">
+        <i class="fa-solid fa-briefcase"></i>
+        5+ Years Experience
+      </div>
+
+      <div class="info-item">
+        <i class="fa-solid fa-server"></i>
+        Enterprise Automation & MFT
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div>
+
+      <div class="section-subtitle">
+        ABOUT ME
+      </div>
+
+      <div class="section-title">
+        My Introduction
+      </div>
+
+      <p class="about-text">
+        Dedicated and results-driven
+        <span class="highlight">Workload Automation Specialist</span>
+        with 5+ years of experience in enterprise job scheduling,
+        workload automation, orchestration, and Managed File Transfer (MFT) solutions.
+      </p>
+
+      <p class="about-text">
+        Experienced in working with Stonebranch,
+        IBM Workload Scheduler (IWS/TWS),
+        and Automic UC4 across complex enterprise environments.
+      </p>
+
+      <p class="about-text">
+        Skilled in installation, upgrades, migrations,
+        High Availability (HA) setup,
+        cloud integrations, REST API/CLI configuration,
+        SSL/SSO/LDAP integrations,
+        and monitoring tools integration.
+      </p>
+
+      <p class="about-text">
+        Strong expertise in Python & Shell scripting
+        to streamline operational processes and improve system efficiency.
+      </p>
+
+      <a href="mailto:rubandevadhas@gmail.com" class="contact-btn">
+
+        <i class="fa-solid fa-envelope"></i>
+
+        Contact Me
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CHATBOT BUTTON -->
+
+<div class="chatbot-toggler">
+  <i class="fa-solid fa-comments"></i>
+</div>
+
+<!-- CHATBOX -->
+
+<div class="chatbot">
+
+  <div class="chat-header">
+
+    <h3>Ruban AI Assistant</h3>
+
+    <span class="close-btn">
+      ✖
+    </span>
+
+  </div>
+
+  <div class="chat-body">
+
+    <div class="bot-message">
+      👋 Hello! Ask me about skills, projects, or experience.
+    </div>
+
+  </div>
+
+  <div class="chat-footer">
+
+    <input
+      type="text"
+      id="user-input"
+      placeholder="Ask something..."
+    >
+
+    <button onclick="sendMessage()">
+      <i class="fa-solid fa-paper-plane"></i>
+    </button>
+
+  </div>
+
+</div>
+
+
+
+
+<div id="chatbot-container"></div>
+<script src="js/chatbot.js"></script>
+<script src="js/about.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>
